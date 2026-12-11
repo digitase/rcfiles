@@ -37,6 +37,14 @@ if [ -n "$ZSH_VERSION" ]; then
     }
     zle -N zle-line-init
 
+    # Disable cycling through completions and inserting the first match
+    unsetopt MENU_COMPLETE
+    unsetopt AUTO_MENU
+
+    # Show a list of matches when ambiguous, but only insert the common prefix
+    setopt AUTO_LIST
+    setopt LIST_AMBIGUOUS
+
 fi
 
 #

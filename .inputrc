@@ -22,3 +22,6 @@ Control-p: menu-complete-backward
 "\ep": previous-history
 "\en": next-history
 
+# immediately list ambiguous options on the first Tab press instead of silently completing partial text
+set show-all-if-ambiguous on
+
