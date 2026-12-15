@@ -32,3 +32,7 @@ Run `init.sh` to symlink files to their correct location.
 	- [mpv](https://mpv.io/) media player
 - `.lintr`
 	- [lintr](https://lintr.r-lib.org/) linter for R
+- `agents/AGENTS.md`
+	- global instructions for coding agents; symlinked to `~/.claude/CLAUDE.md` for [Claude Code](https://code.claude.com/)
+- `agents/skills/`
+	- agent skills (`<name>/SKILL.md`); symlinked to `~/.claude/skills` and `~/.agents/skills`

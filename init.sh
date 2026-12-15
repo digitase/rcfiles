@@ -28,3 +28,10 @@ create_link .gitconfig ~/.gitconfig
 create_link .Rprofile ~/.Rprofile
 create_link .lintr ~/.lintr
 
+
+# Agent config: AGENTS.md as Claude Code's global CLAUDE.md, plus shared skills
+mkdir -p ~/.claude ~/.agents ~/.codex
+create_link agents/AGENTS.md ~/.claude/CLAUDE.md
+create_link agents/AGENTS.md ~/.codex/AGENTS.md
+create_link agents/skills ~/.claude/skills
+create_link agents/skills ~/.agents/skills

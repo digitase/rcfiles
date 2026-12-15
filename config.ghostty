@@ -52,3 +52,6 @@ font-size = 16
 # tmux
 # automatically install its terminfo on remote servers the first time you SSH into them
 shell-integration-features = ssh-env,ssh-terminfo
+
+# advertise xterm-256color by default
+term = xterm-256color
